@@ -1,0 +1,12 @@
+# Python virtual environment
+.venv/
+bin/
+include/
+lib/
+share/
+pyvenv.cfg
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
